@@ -2,7 +2,7 @@ Welcome to the Clive2 wiki!
 
 Clive2 is a Python (2.7) Chatbot
 
-The modules you will need/download are:
+The modules you will need/download before using Clive(2) are:
 
 Wikipedia API for Python. Download >>> https://pypi.python.org/pypi/wikipedia |(No need for any API keys or anything)
 
