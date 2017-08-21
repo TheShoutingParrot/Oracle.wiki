@@ -4,10 +4,10 @@ Clive2 is a Python (2.7) Chatbot
 
 The modules you will need/download before using Clive(2) are:
 
-Wikipedia API for Python. Download >>> https://pypi.python.org/pypi/wikipedia |(No need for any API keys or anything)
+Wikipedia API for Python. Download >>> https://pypi.python.org/pypi/wikipedia (No need for any API keys or anything)
 
-Wolfram alpha API client. Download >>> https://pypi.python.org/pypi/wolframalpha |API key >>> https://developer.wolframalpha.com/portal/apisignup.html
+Wolfram alpha API client. Download >>> https://pypi.python.org/pypi/wolframalpha | API key >>> https://developer.wolframalpha.com/portal/apisignup.html
 
-Wordnick dictionary API for PYTHON. Download >>>  pip install wordnik |API KEY >>> http://developer.wordnik.com/
+Wordnick dictionary API for PYTHON. Download >>>  pip install wordnik | API KEY >>> http://developer.wordnik.com/
 
 config. Download >>> pip install config
