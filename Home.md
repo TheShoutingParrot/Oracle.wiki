@@ -1,8 +1,8 @@
 Welcome to the Oracle wiki!
 
-Oracle is a Python (2.7) Chatbot
+Oracle is a Python (2.7)* Chatbot
 
-The modules you will need/download before using Oracle(2) are:
+The modules you will need/download before using Oracle are:
 
 Wikipedia API for Python. Download >>> https://pypi.python.org/pypi/wikipedia (No need for any API keys or anything)
 
@@ -11,3 +11,7 @@ Wolfram alpha API client. Download >>> https://pypi.python.org/pypi/wolframalpha
 Wordnick dictionary API for PYTHON. Download >>>  pip install wordnik | API KEY >>> http://developer.wordnik.com/
 
 config. Download >>> pip install config
+
+
+
+*should in general work with python 2 but I have made it specifically with Python 2.7 so it may not work with all Python 2 versions
