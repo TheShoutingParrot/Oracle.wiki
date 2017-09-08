@@ -12,6 +12,8 @@ Wordnick dictionary API for PYTHON. Download >>>  pip install wordnik | API KEY 
 
 config. Download >>> pip install config
 
+TextBlob. Download >>> $ pip install textblob $ python -m textblob.download_corpora
+
 
 
 *should in general work with python 2 but I have made it specifically with Python 2.7 so it may not work with all Python 2 versions
