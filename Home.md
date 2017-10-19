@@ -16,7 +16,7 @@ TextBlob. Download >>> $ pip install textblob $ python -m textblob.download_corp
 
 gtts (Google Text To Speech). Download >> pip install gtts
 
-(*Some other modules not listed here may be needed go to the oracleheart.py file and look at what it imports
+(*Some other modules not listed here may be needed to go to the oracleheart.py file and look at what it imports
 and see if you have them all (if not download them.)*)
 
 *should in general work with python 2 but I have made it specifically with Python 2.7 so it may not work with all Python 2 versions
