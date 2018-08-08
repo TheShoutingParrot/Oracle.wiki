@@ -20,3 +20,5 @@ gtts (Google Text To Speech). Download >> pip install gtts
 and see if you have them all (if not download them.)*)
 
 *should in general work with python 2 but I have made it specifically with Python 2.7 so it may not work with all Python 2 versions
+
+(This is very bad spaghetti code, plz dont download or even look at the coe.)
